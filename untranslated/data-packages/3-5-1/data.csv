@@ -1,0 +1,29 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,WHO,SH_SUD_ALCOL,504,None,Y_GE15,None,PT,2020-07-06T00:00:00,2016,0.4
+2016,A,0,WHO,SH_SUD_ALCOL,504,F,Y_GE15,None,PT,2020-07-06T00:00:00,2016,0.1
+2016,A,0,WHO,SH_SUD_ALCOL,504,M,Y_GE15,None,PT,2020-07-06T00:00:00,2016,0.8
+2018,A,0,World Health Organization,SH_SUD_TREAT,504,None,None,SUD_ALCOHOL,PT,2025-05-12T00:00:00,2018,7.08
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_ATS,PT,2025-05-12T00:00:00,2021,14.33
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_ATS,PT,2025-05-12T00:00:00,2021,1.56
+2019,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_COCAINE,PT,2025-05-12T00:00:00,2021,10.07
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_COCAINE,PT,2025-05-12T00:00:00,2021,32.94
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_COCAINE,PT,2025-05-12T00:00:00,2021,17.09
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,4.32
+2018,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,6.41
+2019,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,6.52
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,12.87
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,11.07
+2019,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_OPIOIDS,PT,2025-05-12T00:00:00,2020,2.53
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,None,None,SUD_OPIOIDS,PT,2025-05-12T00:00:00,2020,3.27
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,0.8
+2018,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,1.19
+2019,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,1.07
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,2.82
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,3.84
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,F,None,SUD_OPIOIDS,PT,2025-05-12T00:00:00,2020,0.44
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,6.98
+2018,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,10.32
+2019,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,10.6
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,20.38
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2021,16.43
+2020,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,504,M,None,SUD_OPIOIDS,PT,2025-05-12T00:00:00,2020,6.97

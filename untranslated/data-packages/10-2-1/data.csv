@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1984,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,14.0
+1990,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,13.6
+1998,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,13.1
+2000,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,12.6
+2006,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,11.9
+2013,A,0,Based on data from ENCDM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,504,B50,PT,2025-08-11T00:00:00,2013,11.7

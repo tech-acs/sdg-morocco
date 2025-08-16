@@ -1,0 +1,569 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,CUST_BREAKDOWN_LB,Value
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,None,None,KM2,2025-03-21T00:00:00,2000-2021,,4135.2
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,None,None,KM2,2025-03-21T00:00:00,2000-2021,,6375.6
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C02,None,KM2,2025-03-21T00:00:00,2000-2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C02,None,KM2,2025-03-21T00:00:00,2000-2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C03,None,KM2,2025-03-21T00:00:00,2000-2021,Montane,514.5
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C03,None,KM2,2025-03-21T00:00:00,2000-2021,Montane,866.9
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C04,None,KM2,2025-03-21T00:00:00,2000-2021,Remaining mountain area,3620.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDA,504,C04,None,KM2,2025-03-21T00:00:00,2000-2021,Remaining mountain area,5508.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,None,None,PT,2025-03-21T00:00:00,2000-2021,,1.9
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,None,None,PT,2025-03-21T00:00:00,2000-2021,,3.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C02,None,PT,2025-03-21T00:00:00,2000-2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C02,None,PT,2025-03-21T00:00:00,2000-2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C03,None,PT,2025-03-21T00:00:00,2000-2021,Montane,0.8
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C03,None,PT,2025-03-21T00:00:00,2000-2021,Montane,1.3
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C04,None,PT,2025-03-21T00:00:00,2000-2021,Remaining mountain area,2.5
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_DGRDP,504,C04,None,PT,2025-03-21T00:00:00,2000-2021,Remaining mountain area,3.8
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,1743.7
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,2052.4
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,2210.1
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,2624.9
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,2995.4
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_ART,KM2,2025-03-21T00:00:00,2021,,3242.5
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16527.7
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16216.1
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16491.1
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16418.8
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16488.4
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_CRP,KM2,2025-03-21T00:00:00,2021,,16534.9
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,96287.2
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,96086.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,95583.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,94638.5
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,93788.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_GRS,KM2,2025-03-21T00:00:00,2021,,93221.5
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,137.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,141.4
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,184.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,198.5
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,185.1
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_IWB,KM2,2025-03-21T00:00:00,2021,,176.2
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,122989.2
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,122627.9
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,122414.3
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,121441.1
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,120721.1
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_MGCI,KM2,2025-03-21T00:00:00,2021,,120241.2
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_PSG,KM2,2025-03-21T00:00:00,2021,,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,95.8
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,63.5
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,29.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,20.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,44.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SAF,KM2,2025-03-21T00:00:00,2021,,60.5
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,216.1
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,403.2
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,427.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,393.3
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,295.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SHR,KM2,2025-03-21T00:00:00,2021,,230.4
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11045.8
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11151.5
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11202.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11535.2
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11453.5
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_SNV,KM2,2025-03-21T00:00:00,2021,,11399.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,77749.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,77692.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,77655.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,77866.3
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,78310.8
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TBL,KM2,2025-03-21T00:00:00,2021,,78607.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,9862.4
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,9858.3
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,9883.2
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,9970.6
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,10104.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,None,LC_TRE,KM2,2025-03-21T00:00:00,2021,,10193.9
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_ART,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_CRP,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_GRS,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_IWB,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Alpine,18.3
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_PSG,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SAF,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SHR,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_SNV,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TBL,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C02,LC_TRE,KM2,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,364.2
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,428.2
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,454.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,528.7
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,610.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_ART,KM2,2025-03-21T00:00:00,2021,Montane,664.7
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2501.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2301.3
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2279.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2316.9
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2370.8
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_CRP,KM2,2025-03-21T00:00:00,2021,Montane,2406.8
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48498.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48526.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48502.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48345.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48172.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_GRS,KM2,2025-03-21T00:00:00,2021,Montane,48056.8
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,8.7
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,9.5
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,16.9
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,23.3
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,19.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_IWB,KM2,2025-03-21T00:00:00,2021,Montane,17.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,56169.8
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,56108.2
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,56077.2
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,55991.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,55907.9
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Montane,55852.2
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_PSG,KM2,2025-03-21T00:00:00,2021,Montane,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,10.2
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,9.6
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,4.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,3.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,6.3
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SAF,KM2,2025-03-21T00:00:00,2021,Montane,8.4
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,81.5
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,170.9
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,181.8
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,169.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,121.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SHR,KM2,2025-03-21T00:00:00,2021,Montane,88.7
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4866.9
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4868.7
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4867.9
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4871.6
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4873.8
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_SNV,KM2,2025-03-21T00:00:00,2021,Montane,4875.2
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7226.9
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7221.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7219.9
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7221.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7224.9
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TBL,KM2,2025-03-21T00:00:00,2021,Montane,7227.3
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5077.8
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5099.7
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5108.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5156.7
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5237.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C03,LC_TRE,KM2,2025-03-21T00:00:00,2021,Montane,5291.5
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,1379.5
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,1624.2
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,1755.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,2096.1
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,2385.1
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_ART,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,2577.7
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,14026.1
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,13914.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,14211.3
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,14101.8
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,14117.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_CRP,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,14128.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,47770.3
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,47541.8
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,47062.8
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,46274.8
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,45597.7
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_GRS,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,45146.4
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,129.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,132.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,167.1
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,175.1
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,165.5
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_IWB,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,159.2
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,66801.1
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,66501.4
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,66318.8
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,65431.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,64794.9
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_MGCI,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,64370.6
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_PSG,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,85.5
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,53.9
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,24.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,16.9
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,38.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SAF,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,52.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,134.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,232.4
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,245.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,223.9
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,174.6
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SHR,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,141.7
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6179.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6282.7
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6334.6
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6663.5
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6579.7
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_SNV,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,6523.9
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,70522.7
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,70470.9
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,70435.1
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,70645.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,71085.9
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TBL,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,71379.8
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4784.6
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4758.6
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4774.5
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4814.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4867.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCOV,504,C04,LC_TRE,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,4902.4
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,0.82
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,0.96
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,1.03
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,1.23
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,1.4
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_ART,PT,2025-03-21T00:00:00,2021,,1.52
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.74
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.59
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.72
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.68
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.72
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_CRP,PT,2025-03-21T00:00:00,2021,,7.74
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,45.06
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,44.97
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,44.74
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,44.29
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,43.89
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_GRS,PT,2025-03-21T00:00:00,2021,,43.63
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.06
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.07
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.09
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.09
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.09
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_IWB,PT,2025-03-21T00:00:00,2021,,0.08
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,57.56
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,57.39
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,57.29
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,56.84
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,56.5
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_MGCI,PT,2025-03-21T00:00:00,2021,,56.28
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_PSG,PT,2025-03-21T00:00:00,2021,,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.04
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.03
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.01
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.01
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.02
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SAF,PT,2025-03-21T00:00:00,2021,,0.03
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.1
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.19
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.2
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.18
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.14
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SHR,PT,2025-03-21T00:00:00,2021,,0.11
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.17
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.22
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.24
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.4
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.36
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_SNV,PT,2025-03-21T00:00:00,2021,,5.33
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.39
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.36
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.34
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.44
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.65
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TBL,PT,2025-03-21T00:00:00,2021,,36.79
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.62
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.61
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.63
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.67
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.73
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,None,LC_TRE,PT,2025-03-21T00:00:00,2021,,4.77
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_ART,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_CRP,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_GRS,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_IWB,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.95
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.95
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_MGCI,PT,2025-03-21T00:00:00,2021,Alpine,99.89
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_PSG,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SAF,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SHR,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_SNV,PT,2025-03-21T00:00:00,2021,Alpine,0.11
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TBL,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C02,LC_TRE,PT,2025-03-21T00:00:00,2021,Alpine,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.53
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.62
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.66
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.77
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.89
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_ART,PT,2025-03-21T00:00:00,2021,Montane,0.97
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.64
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.35
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.32
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.38
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.45
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_CRP,PT,2025-03-21T00:00:00,2021,Montane,3.51
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.66
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.7
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.67
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.44
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.18
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_GRS,PT,2025-03-21T00:00:00,2021,Montane,70.02
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.02
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.03
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.03
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_IWB,PT,2025-03-21T00:00:00,2021,Montane,0.02
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.84
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.75
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.7
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.58
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.46
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_MGCI,PT,2025-03-21T00:00:00,2021,Montane,81.37
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_PSG,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SAF,PT,2025-03-21T00:00:00,2021,Montane,0.01
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.12
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.25
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.26
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.25
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.18
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SHR,PT,2025-03-21T00:00:00,2021,Montane,0.13
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.09
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.09
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.09
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.1
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.1
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_SNV,PT,2025-03-21T00:00:00,2021,Montane,7.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.53
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.52
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.52
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.52
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.53
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TBL,PT,2025-03-21T00:00:00,2021,Montane,10.53
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.4
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.43
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.44
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.51
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.63
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C03,LC_TRE,PT,2025-03-21T00:00:00,2021,Montane,7.71
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.95
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,1.12
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,1.21
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,1.45
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,1.64
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_ART,PT,2025-03-21T00:00:00,2021,Remaining mountain area,1.78
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.67
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.6
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.8
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.72
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.74
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_CRP,PT,2025-03-21T00:00:00,2021,Remaining mountain area,9.74
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,32.94
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,32.78
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,32.45
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,31.91
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,31.44
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_GRS,PT,2025-03-21T00:00:00,2021,Remaining mountain area,31.13
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.09
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.09
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.12
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.12
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.11
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_IWB,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.11
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,46.07
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,45.86
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,45.73
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,45.12
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,44.68
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_MGCI,PT,2025-03-21T00:00:00,2021,Remaining mountain area,44.39
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_PSG,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.06
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.04
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.02
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.01
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.03
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SAF,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.04
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.09
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.16
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.17
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.15
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.12
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SHR,PT,2025-03-21T00:00:00,2021,Remaining mountain area,0.1
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.26
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.33
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.37
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.6
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.54
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_SNV,PT,2025-03-21T00:00:00,2021,Remaining mountain area,4.5
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,48.63
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,48.6
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,48.57
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,48.72
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,49.02
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TBL,PT,2025-03-21T00:00:00,2021,Remaining mountain area,49.22
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.3
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.28
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.29
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.32
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.36
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_GRNCVI,504,C04,LC_TRE,PT,2025-03-21T00:00:00,2021,Remaining mountain area,3.38
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,None,None,KM2,2025-03-21T00:00:00,2021,,213666.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C02,None,KM2,2025-03-21T00:00:00,2021,Alpine,18.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C03,None,KM2,2025-03-21T00:00:00,2021,Montane,68636.0
+2000,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0
+2005,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0
+2010,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0
+2015,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0
+2018,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0
+2021,E,0,FAO estimate,Food and Agriculture Organization of the United Nations (FAO),ER_MTN_TOTL,504,C04,None,KM2,2025-03-21T00:00:00,2021,Remaining mountain area,145011.0

@@ -1,0 +1,292 @@
+{
+  "resources": [
+    {
+      "path": "data.csv",
+      "name": "data",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "OBS_STATUS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "A",
+                "D",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MULT",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "0",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SOURCE_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",
+                "Plastic Pollution (MLW, MDMAP, ICC)",
+                "World Environment Situation Room",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SERIES",
+            "type": "string"
+          },
+          {
+            "name": "REF_AREA",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "504",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "CUST_BREAKDOWN",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "None",
+                "C08",
+                "C12",
+                "C124",
+                "C132",
+                "C136",
+                "C170",
+                "C188",
+                "C191",
+                "C192",
+                "C196",
+                "C208",
+                "C212",
+                "C214",
+                "C234",
+                "C246",
+                "C250",
+                "C254",
+                "C270",
+                "C275",
+                "C276",
+                "C288",
+                "C300",
+                "C304",
+                "C312",
+                "C320",
+                "C324",
+                "C328",
+                "C332",
+                "C340",
+                "C352",
+                "C372",
+                "C376",
+                "C380",
+                "C384",
+                "C388",
+                "C400",
+                "C422",
+                "C430",
+                "C434",
+                "C44",
+                "C470",
+                "C474",
+                "C478",
+                "C484",
+                "C504",
+                "C52",
+                "C528",
+                "C558",
+                "C56",
+                "C566",
+                "C578",
+                "C591",
+                "C620",
+                "C624",
+                "C630",
+                "C643",
+                "C659",
+                "C660",
+                "C662",
+                "C686",
+                "C694",
+                "C724",
+                "C732",
+                "C740",
+                "C744",
+                "C752",
+                "C76",
+                "C760",
+                "C780",
+                "C788",
+                "C792",
+                "C796",
+                "C818",
+                "C826",
+                "C831",
+                "C832",
+                "C833",
+                "C84",
+                "C840",
+                "C862",
+                "C92",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "COMPOSITE_BREAKDOWN",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "None",
+                "FCC_E",
+                "FCC_H",
+                "FCC_M",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string"
+          },
+          {
+            "name": "DATA_LAST_UPDATE",
+            "type": "string"
+          },
+          {
+            "name": "TIME_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "2010-2021",
+                "2010-2022",
+                "2010-2019",
+                "2010-2018",
+                "2023",
+                "2022",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "CUST_BREAKDOWN_LB",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Albania",
+                "Algeria",
+                "Canada",
+                "Cabo Verde",
+                "Cayman Islands",
+                "Colombia",
+                "Costa Rica",
+                "Croatia",
+                "Cuba",
+                "Cyprus",
+                "Denmark",
+                "Dominica",
+                "Dominican Republic",
+                "Faeroe Islands",
+                "Finland",
+                "France",
+                "French Guiana",
+                "Gambia",
+                "State of Palestine",
+                "Germany",
+                "Ghana",
+                "Greece",
+                "Greenland",
+                "Guadeloupe",
+                "Guatemala",
+                "Guinea",
+                "Guyana",
+                "Haiti",
+                "Honduras",
+                "Iceland",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Côte d'Ivoire",
+                "Jamaica",
+                "Jordan",
+                "Lebanon",
+                "Liberia",
+                "Libya",
+                "Bahamas",
+                "Malta",
+                "Martinique",
+                "Mauritania",
+                "Mexico",
+                "Morocco",
+                "Barbados",
+                "Netherlands (Kingdom of the)",
+                "Nicaragua",
+                "Belgium",
+                "Nigeria",
+                "Norway",
+                "Panama",
+                "Portugal",
+                "Guinea-Bissau",
+                "Puerto Rico",
+                "Russian Federation",
+                "Saint Kitts and Nevis",
+                "Anguilla",
+                "Saint Lucia",
+                "Senegal",
+                "Sierra Leone",
+                "Spain",
+                "Western Sahara",
+                "Suriname",
+                "Svalbard and Jan Mayen Islands",
+                "Sweden",
+                "Brazil",
+                "Syrian Arab Republic",
+                "Trinidad and Tobago",
+                "Tunisia",
+                "Turkey",
+                "Turks and Caicos Islands",
+                "Egypt",
+                "United Kingdom of Great Britain and Northern Ireland",
+                "Guernsey",
+                "Jersey",
+                "Isle of Man",
+                "Belize",
+                "United States of America",
+                "Venezuela (Bolivarian Republic of)",
+                "British Virgin Islands",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Value",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ],
+  "profile": "data-package",
+  "name": "14-1-1",
+  "title": "(a) Index of coastal eutrophication; and (b) plastic debris density"
+}

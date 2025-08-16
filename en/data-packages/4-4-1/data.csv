@@ -1,0 +1,985 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,URBANISATION,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,28.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,16.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,14.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,22.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,25.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,34.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,46.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,7.4
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.2
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,6.8
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,8.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,18.0
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,9.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,16.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,14.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,10.4
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,11.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,18.4
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,6.8
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,7.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,14.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,21.8
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,17.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,14.4
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,9.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,2.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,15.9
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,26.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,24.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,25.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,28.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,31.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,33.6
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,39.6
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,39.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,41.5
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,25.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,22.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,19.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,26.5
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,33.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,35.3
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,35.5
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,35.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,37.9
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,34.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,34.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,31.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,44.2
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,45.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,48.1
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,54.3
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,54.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,56.5
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,12.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,1.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,5.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.8
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,9.5
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,9.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,10.1
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,22.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,23.3
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,12.5
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,15.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,8.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,16.1
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,18.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,18.9
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,18.9
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,18.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,20.7
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,18.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,20.9
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,21.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,19.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,22.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,31.6
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,34.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,34.9
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,36.8
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,36.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,40.3
+2013,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,21.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,15.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,13.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.7
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,19.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,22.4
+2019,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,22.2
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,22.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,23.6
+2020,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,18.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,19.2
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,3.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,7.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,8.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,8.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,19.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,2.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,4.7
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,5.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,8.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,7.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.2
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,10.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,47.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,46.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,52.4
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,58.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,62.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,86.7
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,31.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,23.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,28.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,32.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,16.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,76.8
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,17.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,5.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,28.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,40.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,3.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,2.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,1.6
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,6.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,15.7
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,5.5
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,11.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,5.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,3.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,9.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.9
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,1.7
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,1.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,9.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,11.5
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,7.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,9.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,4.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,2.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,1.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,8.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,14.1
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,9.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,17.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,15.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,23.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,13.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,7.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,17.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,17.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,22.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,18.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,14.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,29.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,25.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,42.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,4.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,0.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,3.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,2.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,2.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,12.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,6.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,1.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,9.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,7.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,12.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,15.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,10.1
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,9.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,21.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,19.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,26.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,5.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,4.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,9.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,10.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,10.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,12.5
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,3.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,1.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,2.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,1.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,13.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,6.4
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,6.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,2.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,1.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,0.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,4.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,29.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,28.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,41.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,49.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,81.6
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,16.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,15.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,18.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,13.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,71.6
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,36.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,19.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,20.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,28.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,38.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,49.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,7.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,10.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,19.3
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,18.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,19.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,14.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,21.5
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.6
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,4.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,10.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,17.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,27.5
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,25.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,17.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,15.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,14.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,3.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,20.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,31.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,35.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,36.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,44.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,51.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,29.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,27.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,32.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,46.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,46.8
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,44.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,42.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,53.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,61.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,64.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,17.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,2.2
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,5.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,9.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,14.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,29.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,21.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,13.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,20.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,25.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,25.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,24.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,26.1
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,30.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,37.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,44.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,48.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,22.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,24.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,29.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,30.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,23.0
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.1
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,11.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,10.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,22.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,3.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,6.7
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,11.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,7.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,10.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,8.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,12.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,59.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,58.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,59.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,70.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,89.6
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,42.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,29.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,34.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,19.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,79.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,9.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,24.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,2.4
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,3.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,3.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,1.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,11.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,8.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,3.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,1.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,0.4
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,8.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,2.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,2.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,6.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,2.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,0.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,6.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,2.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,2.2
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,12.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,4.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,4.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,0.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,0.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,0.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,1.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,2.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,2.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,3.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,2.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,1.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,1.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,0.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,15.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.7
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,1.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,13.7
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,4.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,27.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,24.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,1.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,5.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y_GE75,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,27.4
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,43.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,0.8
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,8.6
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,21.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,35.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,58.7
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,4.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,4.7
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.4
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,38.8
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,5.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,4.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,6.4
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,1.7
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,5.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,10.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,31.8
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,0.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,0.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,7.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,16.5
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.3
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,5.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,5.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,0.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,5.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,1.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,14.3
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,14.2
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,9.7
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,7.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,8.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,13.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,60.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,13.0
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,9.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,10.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,14.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,16.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,58.1
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,18.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,20.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,32.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,34.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,35.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,85.5
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,5.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,0.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,0.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,3.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,1.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,46.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,7.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,2.8
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,1.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,1.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,1.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,39.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,26.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,11.0
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,11.7
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,20.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,23.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,23.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,70.7
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,7.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,4.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,1.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,1.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,6.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,23.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,44.3
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,0.6
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,16.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.2
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,2.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,2.5
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,4.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,2.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,2.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,1.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,1.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,24.2
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,32.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,42.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,53.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,68.3
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,92.1
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,22.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,13.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,18.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,30.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,16.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,85.9
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,49.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,30.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,34.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,35.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,38.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,49.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,48.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,17.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,11.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,14.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,20.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,17.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,33.9
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,18.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,33.3
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,23.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,9.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,19.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,23.1
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,4.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,7.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,8.7
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,12.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,15.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,54.1
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,23.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,26.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,17.4
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,13.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,18.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,3.4
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,21.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,50.6
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,49.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,49.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,55.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,60.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,60.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,44.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,33.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,44.6
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,60.2
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,63.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,61.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,64.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,58.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,71.6
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,77.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,82.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,85.1
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,23.2
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,1.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,7.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,10.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,17.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,33.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,30.9
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,14.4
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,24.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,28.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,29.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,32.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,37.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,38.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,40.7
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,49.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,53.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,55.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,64.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,30.3
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,19.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,29.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,32.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,38.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,38.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,25.5
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.3
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,12.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.2
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,20.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,3.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,5.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,10.2
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,15.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,16.7
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,11.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,12.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,12.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,9.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,8.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,12.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,95.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,82.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,82.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,77.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,79.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,97.0
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,66.1
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,45.0
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,46.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,48.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,33.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,78.9
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,15.3
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.3
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.8
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,23.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,22.8
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,31.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,42.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,4.3
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,3.4
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,5.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,6.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,7.4
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,7.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,14.1
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,11.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.1
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,4.7
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,3.7
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,8.6
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,8.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,16.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,14.5
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,17.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,12.6
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,12.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,2.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,15.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,18.4
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,23.8
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,30.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,33.2
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,32.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,31.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,17.9
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,19.3
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,26.7
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,33.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,34.4
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,25.8
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,27.9
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,27.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,40.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,41.4
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,43.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,41.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,11.1
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,2.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,9.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,10.9
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,14.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,12.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,9.5
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,19.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,22.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,22.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,12.0
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,15.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,15.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,20.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,30.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,34.0
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,33.8
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,25.4
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,12.9
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,14.4
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,21.7
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,22.1
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,23.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,20.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,10.3
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,6.6
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.8
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,2.9
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,11.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,11.9
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,12.7
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,20.0
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,3.0
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.6
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,5.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,5.3
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,8.5
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.9
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,3.9
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,7.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,3.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.5
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.1
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,10.1
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,37.5
+2015,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,41.1
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,47.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,54.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,56.6
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,84.7
+2012,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,21.2
+2014,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,19.2
+2016,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,26.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,28.6
+2018,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,12.2
+2021,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,None,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,75.6
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,28.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,14.4
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,12.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,17.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,22.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,31.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,44.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,4.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,4.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,6.5
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,7.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,8.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,18.8
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,7.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,12.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,10.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,7.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,10.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,8.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,18.1
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.1
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,1.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,6.1
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,6.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,11.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,18.6
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,15.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,12.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,10.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,8.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,2.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,17.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,17.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,22.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,27.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,28.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,28.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,35.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,17.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,16.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,23.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,30.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,32.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,34.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,27.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,28.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,42.1
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,42.7
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,42.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,51.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,7.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,0.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,4.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,4.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,4.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,7.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,18.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,10.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,7.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,15.2
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,16.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,15.6
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,18.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,15.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,14.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,19.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,29.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,30.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,29.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,31.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,11.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,10.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.5
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,21.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,15.4
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,1.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.7
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,8.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,18.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,0.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,4.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,4.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,6.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.6
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,4.5
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,4.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,4.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,8.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,40.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,39.1
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,45.6
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,55.6
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,59.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,84.2
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,29.5
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,23.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,24.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,31.3
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,15.4
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,F,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,75.4
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,17.6
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,5.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,1.6
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,6.9
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,4.6
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,18.3
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,36.0
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,8.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,2.4
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,21.9
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,5.5
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,37.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,47.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,8.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,0.6
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,12.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,1.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,27.9
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,35.8
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,14.8
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,1.1
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,16.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,5.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,58.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,19.8
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,3.5
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,2.9
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,16.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,6.3
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,F,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,19.1
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,28.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,18.9
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,16.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,26.8
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,27.8
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,38.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2021,48.2
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,10.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,6.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,7.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,9.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_FONLCRS,PT,2025-03-14T00:00:00,2021,17.2
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,11.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,20.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,17.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.7
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,13.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2021,18.7
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,2.4
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,5.4
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,6.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,7.6
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,7.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,17.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2021,25.0
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,19.8
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,16.2
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,12.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,10.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,11.7
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,2.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2021,14.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,32.5
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,28.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,30.6
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,35.7
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,38.3
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2021,48.1
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,28.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,22.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,29.1
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,37.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,38.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2021,41.5
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,41.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,34.6
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,46.4
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,49.1
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,54.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2021,61.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,18.4
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,2.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,6.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,8.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,8.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2021,12.9
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPRVCY,PT,2025-03-14T00:00:00,2021,27.9
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,21.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,10.3
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,17.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,21.5
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,22.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2021,23.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSCRTY,PT,2025-03-14T00:00:00,2021,26.3
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,25.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,25.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,34.2
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,39.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,40.0
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2021,48.8
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,21.0
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,16.2
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,18.9
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,20.0
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,26.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2021,25.7
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ICTVRFY,PT,2025-03-14T00:00:00,2021,23.2
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,4.8
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.8
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,5.4
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,9.0
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,11.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,9.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2021,20.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,3.7
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,1.9
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,5.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,6.2
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,10.5
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2021,9.8
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,5.3
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,9.7
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.2
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.7
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,6.1
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2021,12.0
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,55.6
+2015,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,54.8
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,59.3
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,60.9
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,65.8
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2021,89.3
+2012,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,33.7
+2014,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,24.0
+2016,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,32.1
+2017,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,33.4
+2018,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,18.2
+2021,A,0,Aged 5 and older.,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,None,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2021,78.3
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,17.0
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,5.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,1.8
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,8.0
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,2.5
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,R,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,14.4
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,36.0
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,16.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,2.8
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,28.2
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,6.4
+2012,A,0,Aged 6-74.,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,None,U,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,47.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2017,6.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2017,1.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2017,0.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2017,0.9
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2017,2.1
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2017,0.1
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2017,2.2
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2017,0.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTPST,PT,2025-03-14T00:00:00,2017,0.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2017,2.0
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2017,0.1
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2017,1.5
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ONLCNS,PT,2025-03-14T00:00:00,2017,0.4
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_ONLSFT,PT,2025-03-14T00:00:00,2017,1.3
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_SNTWK,PT,2025-03-14T00:00:00,2017,31.8
+2017,A,0,,Agence Nationale de Réglementation des Télécommunications (ANRT),SE_ADT_ACTS,504,M,Y_GE75,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2017,9.6
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y0T14,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,39.9
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y0T14,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,1.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y0T14,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,10.3
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y0T14,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,17.9
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,64.3
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,21.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,4.7
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,31.4
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,3.2
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y15T24,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,74.5
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_DLDONLD,PT,2025-03-14T00:00:00,2012,10.6
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_GSINF,PT,2025-03-14T00:00:00,2012,11.5
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_GSPUR,PT,2025-03-14T00:00:00,2012,2.3
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_HLTHINF,PT,2025-03-14T00:00:00,2012,18.5
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_INTBNK,PT,2025-03-14T00:00:00,2012,7.0
+2012,A,0,,AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUJNICATIONS,SE_ADT_ACTS,504,M,Y25T74,None,SKILL_VOIP,PT,2025-03-14T00:00:00,2012,23.4
